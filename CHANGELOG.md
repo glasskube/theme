@@ -1,5 +1,13 @@
 # Changelog
 
+## [0.1.5](https://github.com/glasskube/theme/compare/v0.1.4...v0.1.5) (2026-12-19)
+
+
+### Other
+
+* **deps:** update googleapis/release-please-action action to v5.0.3 ([#220](https://github.com/glasskube/theme/issues/220)) ([4d2f042](https://github.com/glasskube/theme/commit/4d2f0427df152c099f6132564613788b180a9c1b))
+* **deps:** update googleapis/release-please-action action to v5.0.4 ([#224](https://github.com/glasskube/theme/issues/224)) ([154325d](https://github.com/glasskube/theme/commit/154325d64c1bf3e5c46924dc117a7e7e0c242a3e))
+
 ## [0.1.4](https://github.com/glasskube/theme/compare/v0.1.3...v0.1.4) (2026-12-10)
 
 
